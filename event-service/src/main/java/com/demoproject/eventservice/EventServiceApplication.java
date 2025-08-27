@@ -7,7 +7,7 @@ import org.springframework.security.config.annotation.method.configuration.Enabl
 
 @SpringBootApplication
 @EnableFeignClients// Enables Feign client scanning
-@EnableMethodSecurity // Enables @PreAuthorize, @Secured, etc.
+@EnableMethodSecurity // Enables @PreAuthorize, @Secured, etc..
 public class EventServiceApplication {
 
     public static void main(String[] args) {
